@@ -4,7 +4,7 @@
 
 ### Saif Khan · Red Team Engineer · SOC / DFIR / AI Security
 
-**16+ years breaking in. 100,000+ defenders trained to stop it.**
+**16+ years in the industry — deployment to penetration testing, compliance to cloud. 100,000+ defenders trained to stop it.**
 
 ![Experience](https://img.shields.io/badge/Experience-16%2B_years-0d1117?style=for-the-badge&color=1f6feb)
 ![Trained](https://img.shields.io/badge/Trained-100%2C000%2B-0d1117?style=for-the-badge&color=238636)
@@ -21,7 +21,7 @@
 
 ```text
 $ whoami
-saif_khan — instructor by day, adversary by design
+saif_khan — industry practitioner first, instructor by choice, adversary by design
 
 $ cat /etc/mission
 Think like the attacker. Teach like a mentor. Defend like it matters.
@@ -45,7 +45,9 @@ $ ./status --now
 
 - **SOC & Incident Response** — SIEM design, triage, DFIR, threat hunting
 - **Detection engineering** — logs that talk before the ransom note does
-- **Compliance** — ISO 27001 · NIST CSF · PCI DSS
+- **Compliance & audit** — PCI DSS · HIPAA · ISO 27001 · NIST CSF
+- **Deployment & architecture** — security tooling rollout, network segmentation, cloud security (AWS/Azure/GCP), identity & access
+- **Industry first** — training is what I share; deployment, VAPT, compliance and cloud are what I do
 
 ## 🛠️ Weapons-grade tools, free for learners
 
